@@ -1,0 +1,540 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2          libname samples base "%sysfunc(pathname(work))";
+NOTE: Library SAMPLES assigned path=/tmp/work/r_7a39de5315914ff09794499baa7e93c8/work/1eec043b-c8ad-402d-87ed-243144e89262.
+3          libname mydblib base "%sysfunc(pathname(work))";
+NOTE: Library MYDBLIB assigned path=/tmp/work/r_7a39de5315914ff09794499baa7e93c8/work/1eec043b-c8ad-402d-87ed-243144e89262.
+4
+5           /*********************************************************************/
+6           /*          S A S   S A M P L E   L I B R A R Y                      */
+7           /*                                                                   */
+8           /*    NAME: createSampleData.sas                                     */
+9           /*   TITLE: Creating SAS Data Sets and DBMS Tables                   */
+10          /* PRODUCT: SAS/ACCESS Software for Relational Databases             */
+11          /*  SYSTEM: z/OS, UNIX, WINDOWS                                      */
+12          /*    KEYS: DATABASE LIBNAME                                         */
+13          /*     REF: SAS/ACCESS 9 for Relational Databases: Reference         */
+14          /*   USAGE: Invoke SAS, submit the autoexec, createLibname,          */
+15          /*          then submit this program.                                */
+16          /*    NOTE: This file creates the SAS data sets and DBMS tables      */
+17          /*          that are used in the samples.                            */
+18          /*    NOTE: When you create DBMS tables from the SAS data sets       */
+19          /*          below, the data in some of your DBMS columns might       */
+20          /*          not load in the correct format.  Therefore, you might    */
+21          /*          need to use a LIBNAME option, such as DBTYPE=, on        */
+22          /*          your LIBNAME statement to format the data correctly.     */
+23          /*          See your SAS/ACCESS documentation for details.           */
+24          /*********************************************************************/
+25
+26           /*--------------------------------------------------------*/
+27           /*   CREATE THE DATA FILE FOR THE SAMDAT1 TABLE           */
+28           /*--------------------------------------------------------*/
+29
+30         data samples.samdat1;
+31            input FLIGHT $3. +5 DATES date7. +3 DEPART time5. +2 ORIG $3.
+32                  +3 DEST $3.  +7 MILES +6 BOARDED +6 CAPACITY;
+33            format DATES date9. DEPART time5.;
+34            informat DATES date7. DEPART time5.;
+35            datalines;
+82         ;
+83
+NOTE: DATA SAMPLES.SAMDAT1
+
+NOTE: Processing inline DATALINES (46 lines)
+
+NOTE: The data set SAMPLES.SAMDAT1 has 46 observations and 8 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+84         proc sql outobs=15;
+85            title "SAMDAT1 Data (Partial)";
+86            select * from samples.samdat1;
+87
+88           /*--------------------------------------------------------*/
+89           /*   CREATE THE DATA FILE FOR THE SAMDAT2 TABLE           */
+90           /*--------------------------------------------------------*/
+91
+92         data samples.samdat2;
+NOTE: PROC SQL 
+
+WARNING: Statement terminated early due to OUTOBS=15 option.
+NOTE: PROC SQL statement used.
+93            input FLIGHT $3. +5 DATES date7. +2 ORIG $3. +3 DEST $3. +3
+94                  DELAYCAT $15. +2 DESTYPE $15. +8 DELAY;
+95            informat DATES date7.;
+96            format DATES date9.;
+97            datalines;
+144        ;
+145
+NOTE: DATA SAMPLES.SAMDAT2
+
+NOTE: Processing inline DATALINES (46 lines)
+
+NOTE: The data set SAMPLES.SAMDAT2 has 46 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+146        proc sql outobs=15;
+147           title "SAMDAT2 Data (Partial)";
+148           select * from samples.samdat2;
+149
+150          /*--------------------------------------------------------*/
+151          /*   CREATE THE DATA FILE FOR THE SAMDAT3 TABLE           */
+152          /*--------------------------------------------------------*/
+153
+154        data samples.samdat3;
+NOTE: PROC SQL 
+
+WARNING: Statement terminated early due to OUTOBS=15 option.
+NOTE: PROC SQL statement used.
+155           input FLIGHT $3.  +5 DATES date7. +2 DEST $3. +8 BOARDED;
+156           informat DATES date7.;
+157           format DATES date9.;
+158           datalines;
+185        ;
+186
+NOTE: DATA SAMPLES.SAMDAT3
+
+NOTE: Processing inline DATALINES (26 lines)
+
+NOTE: The data set SAMPLES.SAMDAT3 has 26 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+187        proc sql outobs=15;
+188           title "SAMDAT3 Data (Partial)";
+189           select * from samples.samdat3;
+190
+191          /*--------------------------------------------------------*/
+192          /*   CREATE THE DATA FILE FOR THE SAMDAT4 TABLE           */
+193          /*--------------------------------------------------------*/
+194
+195        data samples.samdat4;
+NOTE: PROC SQL 
+
+WARNING: Statement terminated early due to OUTOBS=15 option.
+NOTE: PROC SQL statement used.
+196           input FLIGHT $3. +5 DATES date7. +2 DEST $3. +3 IDNUM $4.;
+197           format DATES date9.;
+198           informat DATES date7.;
+199           datalines;
+356        ;
+357
+NOTE: DATA SAMPLES.SAMDAT4
+
+NOTE: Processing inline DATALINES (156 lines)
+
+NOTE: The data set SAMPLES.SAMDAT4 has 100 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+358        proc sql outobs=15;
+359           title "SAMDAT4 Data (Partial)";
+360           select * from samples.samdat4;
+361
+362          /*--------------------------------------------------------*/
+363          /*   CREATE THE DATA FILE FOR THE SAMDAT5 TABLE           */
+364          /*--------------------------------------------------------*/
+365
+366        data samples.samdat5;
+NOTE: PROC SQL 
+
+WARNING: Statement terminated early due to OUTOBS=15 option.
+NOTE: PROC SQL statement used.
+367           input IDNUM $4. +3 SEX $1. +4 JOBCODE $3. +8 SALARY 6.
+368                 +2 BIRTH date7. +2 HIRED date7.;
+369           informat BIRTH date7. HIRED date7.;
+370           format BIRTH date9. HIRED date9.;
+371           datalines;
+520        ;
+521
+NOTE: DATA SAMPLES.SAMDAT5
+
+NOTE: Processing inline DATALINES (148 lines)
+
+NOTE: The data set SAMPLES.SAMDAT5 has 100 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+522        proc sql outobs=15;
+523           title "SAMDAT5 Data (Partial)";
+524           select * from samples.samdat5;
+525
+526          /*--------------------------------------------------------*/
+527          /*   CREATE THE DATA FILE FOR THE SAMDAT6 TABLE           */
+528          /*--------------------------------------------------------*/
+529
+530        data samples.samdat6;
+NOTE: PROC SQL 
+
+WARNING: Statement terminated early due to OUTOBS=15 option.
+NOTE: PROC SQL statement used.
+531           input IDNUM $4. +3 SEX $1. +4 JOBCODE $3. +9 SALARY 5.
+532                 +2 BIRTH date7. +2 HIRED date7.;
+533           informat BIRTH date7. HIRED date7.;
+534           format BIRTH date9. HIRED date9.;
+535           datalines;
+548        ;
+549
+NOTE: DATA SAMPLES.SAMDAT6
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: The data set SAMPLES.SAMDAT6 has 12 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+550        proc sql;
+551           title "SAMDAT6 Data";
+552           select * from samples.samdat6;
+553
+554          /*--------------------------------------------------------*/
+555          /*   CREATE THE DATA FILE FOR THE SAMDAT7 TABLE           */
+556          /*--------------------------------------------------------*/
+557
+558        data samples.samdat7;
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+559           input IDNUM $4. +3 LNAME $15. +2 FNAME $15. +2 CITY $15. +2
+560                 STATE $2. +5 HPHONE $12.;
+561           datalines;
+710        ;
+711
+NOTE: DATA SAMPLES.SAMDAT7
+
+NOTE: Processing inline DATALINES (148 lines)
+
+NOTE: The data set SAMPLES.SAMDAT7 has 100 observations and 6 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+712        proc sql outobs=15;
+713           title "SAMDAT7 Data (Partial)";
+714           select * from samples.samdat7;
+715
+716          /*--------------------------------------------------------*/
+717          /*   CREATE THE DATA FILE FOR THE SAMDAT8 TABLE           */
+718          /*--------------------------------------------------------*/
+719
+720        data samples.samdat8;
+NOTE: PROC SQL 
+
+WARNING: Statement terminated early due to OUTOBS=15 option.
+NOTE: PROC SQL statement used.
+721           input SUPID $4. +8 STATE $2. +5  JOBCAT  $2.;
+722           label SUPID='Supervisor Id' JOBCAT='Job Category';
+723           datalines;
+743        ;
+744
+NOTE: DATA SAMPLES.SAMDAT8
+
+NOTE: Processing inline DATALINES (19 lines)
+
+NOTE: The data set SAMPLES.SAMDAT8 has 19 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+745        proc sql  outobs=15;
+746           title "SAMDAT8 Data (Partial)";
+747           select * from samples.samdat8;
+748
+749          /*--------------------------------------------------------*/
+750          /*   CREATE THE DATA FILE FOR THE SAMDAT9 TABLE          */
+751          /*--------------------------------------------------------*/
+752
+753        DATA samples.SAMDAT9;
+NOTE: PROC SQL 
+
+WARNING: Statement terminated early due to OUTOBS=15 option.
+NOTE: PROC SQL statement used.
+754            INPUT  @1  INVNUM   5.          /* INVOICE NUMBER - THIS IS */
+755                                            /* THE PRIMARY KEY          */
+756
+757                   @7  BILLEDTO $8.         /* COMPANY THAT PLACED THE  */
+758                                            /* THE ORDER - THIS IS A    */
+759                                            /* FOREIGN KEY THAT RELATES */
+760                                            /* TO THE CUSTOMER COLUMN IN*/
+761                                            /* SAMDAT11                */
+762
+763                   @15 AMTBILL  15.2        /* AMOUNT OF BILL IN LOCAL  */
+764                                            /* CURRENCY                 */
+765                   @30 COUNTRY  $20.
+766                   @50 AMTINUS  11.2 /      /* AMOUNT OF BILL IN U.S.   */
+767                                            /* DOLLARS                  */
+768
+769                   @1  BILLEDBY 6.          /* EMPLOYEE THAT WROTE THE  */
+770                                            /* BILL - THIS IS A FOREIGN */
+771                                            /* KEY THAT RELATES TO THE  */
+772                                            /* EMPID COLUMN IN THE      */
+773                                            /* SAMDAT10 TABLE          */
+774
+775                   @10 BILLEDON DATE7.      /* DATE THAT BILL WAS SENT  */
+776
+777                   @20 PAIDON   DATE7. ;    /* DATE THAT BILL WAS PAID  */
+778            FORMAT BILLEDON DATE9.  PAIDON DATE9.;
+779            DATALINES;
+814           ;
+815
+NOTE: DATA SAMPLES.SAMDAT9
+
+NOTE: Processing inline DATALINES (34 lines)
+
+NOTE: The data set SAMPLES.SAMDAT9 has 17 observations and 8 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+816        proc sql outobs=15;
+817           title "SAMDAT9 Data (Partial)";
+818           select * from samples.samdat9;
+819
+820          /*--------------------------------------------------------*/
+821          /*   CREATE THE DATA FILE FOR THE SAMDAT10 TABLE          */
+822          /*--------------------------------------------------------*/
+823
+824        DATA samples.SAMDAT10;
+NOTE: PROC SQL 
+
+WARNING: Statement terminated early due to OUTOBS=15 option.
+NOTE: PROC SQL statement used.
+825            INPUT @1  EMPID     6.          /* EMPLOYEE ID NUMBER - THIS */
+826                                            /* IS THE PRIMARY KEY        */
+827                  @10 HIREDATE  DATE7.
+828                  @20 SALARY    8.2
+829                  @30 DEPT      $6.
+830                  @40 JOBCODE   5.
+831                  @47 GENDER    $1.
+832
+833
+834                  @50 BIRTHDTE  DATE7. /
+835                  @1  LASTNAME  $18.
+836                  @20 FRSTNAME  $15.
+837                  @40 MIDNAME   $15.
+838                  @60 PHONE     $4. ;
+839            FORMAT HIREDATE DATE9.  BIRTHDTE DATE9.;
+840            DATALINES;
+885          ;
+886
+NOTE: DATA SAMPLES.SAMDAT10
+
+NOTE: Processing inline DATALINES (44 lines)
+
+NOTE: The data set SAMPLES.SAMDAT10 has 22 observations and 11 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+887        proc sql  outobs=15;
+888           title "SAMDAT10 Data (Partial)";
+889           select * from samples.samdat10;
+890
+891          /*--------------------------------------------------------*/
+892          /*   CREATE THE DATA FILE FOR THE SAMDAT11 TABLE          */
+893          /*--------------------------------------------------------*/
+894
+895        DATA samples.SAMDAT11;
+NOTE: PROC SQL 
+
+WARNING: Statement terminated early due to OUTOBS=15 option.
+NOTE: PROC SQL statement used.
+896             INPUT @1   CUSTOMER    $8.       /* CUSTOMER NUMBER - THIS */
+897                                              /* IS THE PRIMARY KEY     */
+898                   @10  STATE       $2.
+899                   @13  ZIPCODE     $5.       /* ZIPCODE IF COMPANY IS  */
+900                                              /* IN THE U.S., OTHERWISE */
+901                                              /* IT IS THE MAIL CODE    */
+902                                              /* APPROPRIATE FOR THE    */
+903                                              /* COUNTRY WHERE THE      */
+904                                              /* COMPANY IS LOCATED     */
+905                   @20  COUNTRY     $20.
+906                   @42  PHONE       $12.  /
+907                   @1   NAME        $60.  /   /* CUSTOMER'S COMPANY NAME*/
+908                   @1   CONTACT     $30.      /* CONTACT AT CUSTOMER'S  */
+909                                              /* COMPANY                */
+910                   @31  ADDRESS     $40.  /
+911                   @1   CITY        $25.
+912                   @30  FIRSTORD    DATE7.;   /* DATE OF FIRST ORDER    */
+913             FORMAT FIRSTORD DATE9.;
+914             DATALINES;
+999        ;
+1000
+NOTE: DATA SAMPLES.SAMDAT11
+
+NOTE: Processing inline DATALINES (84 lines)
+
+NOTE: The data set SAMPLES.SAMDAT11 has 21 observations and 10 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+1001       proc sql  outobs=15;
+1002          title "SAMDAT11 Data (Partial)";
+1003          select * from samples.samdat11;
+1004
+1005         /*--------------------------------------------------------*/
+1006         /*   CREATE THE DATA FILE FOR THE SAMDAT12 TABLE          */
+1007         /*--------------------------------------------------------*/
+1008       DATA samples.SAMDAT12;
+NOTE: PROC SQL 
+
+WARNING: Statement terminated early due to OUTOBS=15 option.
+NOTE: PROC SQL statement used.
+1009           INPUT @1  ORDERNUM 5.       /* ORDER NUMBER - THIS IS THE   */
+1010                                       /* PRIMARY KEY                  */
+1011
+1012                 @6  STOCKNUM 4.       /* STOCK NUMBER - THIS IS A     */
+1013                                       /* FOREIGN KEY THAT RELATES TO  */
+1014                                       /* PRODUCTID COLUMN IN THE      */
+1015                                       /* SPECPROD TABLE               */
+1016
+1017                 @10 LENGTH   4.       /* LENGTH OF MATERIAL ORDERED   */
+1018
+1019                 @15 FABCHARG 11.2     /* FABRIC CHARGES               */
+1020
+1021                 @27 SHIPTO   $8.      /* CUSTOMER THAT ORDER IS TO BE */
+1022                                       /* SHIPPED TO- THIS IS A FOREIGN*/
+1023                                       /* KEY THAT RELATES TO THE      */
+1024                                       /* CUSTOMER COLUMN IN THE       */
+1025                                       /* CUST TABLE              */
+1026
+1027                 @35 DATEORD  DATE7.   /* DATE OF ORDER                */
+1028                 @45 SHIPPED  DATE7.   /* DATE THAT ORDER WAS SHIPPED  */
+1029
+1030                 @55 TAKENBY  6.       /* EMPLOYEE THAT TOOK THE ORDER */
+1031                                       /* THIS IS A FOREIGN KEY THAT   */
+1032                                       /* RELATES TO THE EMPID COLUMN  */
+1033                                       /* IN EMP                       */
+1034
+1035                 @62 PROCSBY  6.       /* EMPLOYEE THAT PROCESSED THE  */
+1036                                       /* THE ORDER - THIS IS A FOREIGN*/
+1037                                       /* KEY THAT RELATES TO THE EMPID*/
+1038                                       /* IN EMP                       */
+1039
+1040                 @69 SPECFLAG $1. ;    /* SIGNALS WHETHER THERE ARE   */
+1041                                       /* SPECIAL INSTRUCTIONS        */
+1042            FORMAT DATEORD DATE9. SHIPPED DATE9.;
+1043            DATALINES;
+1082          ;
+1083
+NOTE: DATA SAMPLES.SAMDAT12
+
+NOTE: Processing inline DATALINES (38 lines)
+
+NOTE: The data set SAMPLES.SAMDAT12 has 38 observations and 10 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+1084       proc sql  outobs=15;
+1085          title "SAMDAT12 Data (Partial)";
+1086          select * from samples.samdat12;
+1087
+1088        /*==========================*/
+1089        /* LIBNAME Sample 17        */
+1090        /*==========================*/
+1091
+1092       title 'Libname Sample 17: Ranking of Delayed Flights';
+1093
+1094       options pageno=1;
+1095
+1096       proc rank data=mydblib.SAMDAT2 descending
+NOTE: PROC SQL 
+
+WARNING: Statement terminated early due to OUTOBS=15 option.
+NOTE: PROC SQL statement used.
+1097           ties=low out=work.ranked;
+1098         var DELAY;
+1099         ranks RANKING;
+1100       run;
+NOTE: PROC RANK data=MYDBLIB.SAMDAT2 out=WORK.RANKED descending
+
+
+NOTE: There were 46 observations read from the data set MYDBLIB.SAMDAT2.
+NOTE: The data set WORK.RANKED has 46 observations and 8 variables.
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+1101
+1102       proc print data=work.ranked;
+1103         format DELAY 2.0;
+1104       run;
+NOTE: PROC PRINT data=WORK.RANKED
+
+NOTE: PROC PRINT completed: 46 observations printed, 8 variables
+
+NOTE: There were 46 observations read from the data set WORK.RANKED.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+1105
+1106        /*==========================*/
+1107        /* LIBNAME Sample 17a        */
+1108        /*==========================*/
+1109
+1110       data mydblib.SAMTEMP;
+1111        set mydblib.SAMDAT2;
+1112       run;
+NOTE: DATA MYDBLIB.SAMTEMP
+
+
+NOTE: There were 46 observations read from the data set MYDBLIB.SAMDAT2.
+NOTE: The data set MYDBLIB.SAMTEMP has 46 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+1113       proc delete data=mydblib.SAMTEMP; run;
+NOTE: PROC DELETE datasets=mydblib.SAMTEMP
+
+NOTE: Deleting MYDBLIB.SAMTEMP (memtype=DATA).
+1114
+1115        /*==========================*/
+1116        /* LIBNAME Sample 18        */
+1117        /*==========================*/
+1118
+1119       title 'Libname Sample 18: Number of Employees by Jobcode';
+1120
+1121       proc tabulate data=mydblib.SAMDAT5 format=3.0;
+1122          class JOBCODE;
+1123          table JOBCODE*n;
+1124          keylabel n="#";
+1125       run;
+NOTE: PROC TABULATE
+1126
+1127        /*==========================*/
+1128        /* LIBNAME Sample 19        */
+1129        /*==========================*/
+1130
+1131       title 'Libname Sample 19: SAMAT5 After Appending SAMDAT6';
+1132
+1133       proc append base=mydblib.SAMDAT5
+1134                   data=mydblib.SAMDAT6;
+1135       run;
+NOTE: PROC APPEND base=MYDBLIB.SAMDAT5 data=MYDBLIB.SAMDAT6
+
+NOTE: Appending MYDBLIB.SAMDAT6 to MYDBLIB.SAMDAT5.
+NOTE: There were 12 observations read from the data set MYDBLIB.SAMDAT6.
+NOTE: 12 observations added.
+NOTE: The data set MYDBLIB.SAMDAT5 has 112 observations and 6 variables.
+1136
+1137       proc print data=mydblib.SAMDAT5;
+1138       run;
+NOTE: PROC PRINT data=MYDBLIB.SAMDAT5
+
+NOTE: PROC PRINT completed: 100 observations printed, 6 variables
+
+NOTE: There were 100 observations read from the data set MYDBLIB.SAMDAT5.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+1139
+1140
+1141        /*==========================*/
+1142        /* LIBNAME Sample 20        */
+1143        /*==========================*/
+1144
+1145       title 'Libname Sample 20: Invoice Frequency by Country';
+1146
+1147       proc freq data=mydblib.SAMDAT9 (keep=INVNUM COUNTRY);
+1148         tables COUNTRY;
+1149       run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+1150
+1151        /*==========================*/

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_core_proc_sql_samples",
+  "source_file": "SAS Foundation/coreSamples.sas",
+  "source_blob_sha": "668ef899a2bfcb5f63b7f92aa2f6889d9ce8319c",
+  "source_commit": "1ebf3b76aa92a5cf57c113cf849a1daaadf86bc8",
+  "notes": "createSampleData.sas lines 1-1082 (data build) followed by coreSamples.sas lines 80-137 (LIBNAME Samples 5-8: PROC SQL group-by, where/order-by, joins). mydblib and samples both point at a scratch dir."
+}

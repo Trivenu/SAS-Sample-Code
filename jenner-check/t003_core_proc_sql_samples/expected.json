@@ -1,0 +1,30 @@
+{
+  "_captured_at": "2026-12-02T09:05:40.053069Z",
+  "_captured_run_id": "r_49e089c6eee14aebb178f97c523d6655",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "The data set SAMPLES.SAMDAT1 has 46 observations and 8 variables.",
+    "PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "Statement terminated early due to OUTOBS=15 option.",
+      "Statement terminated early due to OUTOBS=15 option.",
+      "Statement terminated early due to OUTOBS=15 option.",
+      "Statement terminated early due to OUTOBS=15 option.",
+      "Statement terminated early due to OUTOBS=15 option.",
+      "Statement terminated early due to OUTOBS=15 option.",
+      "Statement terminated early due to OUTOBS=15 option.",
+      "Statement terminated early due to OUTOBS=15 option.",
+      "Statement terminated early due to OUTOBS=15 option.",
+      "Statement terminated early due to OUTOBS=15 option.",
+      "Statement terminated early due to OUTOBS=15 option."
+    ]
+  }
+}
