@@ -1,0 +1,361 @@
+                                                 SAMDAT1 Data (Partial)          09:05 Wednesday, December 2, 2026     1
+
+FLIGHT      DATES  DEPART  ORIG  DEST     MILES   BOARDED  CAPACITY
+-------------------------------------------------------------------
+114     01MAR1998    7:10  LGA   LAX       2475       172       210
+202     01MAR1998   10:43  LGA   ORD        740       151       210
+219     01MAR1998    9:31  LGA   LON       3442       198       250
+622     01MAR1998   12:19  LGA   FRA       3857       207       250
+132     01MAR1998   15:35  LGA   YYZ        366       115       178
+271     01MAR1998   13:17  LGA   PAR       3635       138       250
+302     01MAR1998   20:22  LGA   WAS        229       105       180
+114     02MAR1998    7:10  LGA   LAX       2475       119       210
+202     02MAR1998   10:43  LGA   ORD        740       120       210
+219     02MAR1998    9:31  LGA   LON       3442       147       250
+622     02MAR1998   12:19  LGA   FRA       3857       176       250
+132     02MAR1998   15:35  LGA   YYZ        366       106       178
+302     02MAR1998   20:22  LGA   WAS        229        78       180
+271     02MAR1998   13:17  LGA   PAR       3635       104       250
+114     03MAR1998    7:10  LGA   LAX       2475       197       210
+
+                                                 SAMDAT2 Data (Partial)          09:05 Wednesday, December 2, 2026     2
+
+FLIGHT      DATES  ORIG  DEST  DELAYCAT         DESTYPE             DELAY
+-------------------------------------------------------------------------
+114     01MAR1998  LGA   LAX   1-10 Minutes     Domestic                8
+202     01MAR1998  LGA   ORD   No Delay         Domestic               -5
+219     01MAR1998  LGA   LON   11+ Minutes      International          18
+622     01MAR1998  LGA   FRA   No Delay         International          -5
+132     01MAR1998  LGA   YYZ   11+ Minutes      International          14
+271     01MAR1998  LGA   PAR   1-10 Minutes     International           5
+302     01MAR1998  LGA   WAS   No Delay         Domestic               -2
+114     02MAR1998  LGA   LAX   No Delay         Domestic                0
+202     02MAR1998  LGA   ORD   1-10 Minutes     Domestic                5
+219     02MAR1998  LGA   LON   11+ Minutes      International          18
+622     02MAR1998  LGA   FRA   No Delay         International           0
+132     02MAR1998  LGA   YYZ   1-10 Minutes     International           5
+271     02MAR1998  LGA   PAR   1-10 Minutes     International           4
+302     02MAR1998  LGA   WAS   No Delay         Domestic                0
+114     03MAR1998  LGA   LAX   No Delay         Domestic               -1
+
+                                                 SAMDAT3 Data (Partial)          09:05 Wednesday, December 2, 2026     3
+
+FLIGHT      DATES  DEST   BOARDED
+---------------------------------
+219     01MAR1998  LON        198
+622     01MAR1998  FRA        207
+132     01MAR1998  YYZ        115
+271     01MAR1998  PAR        138
+219     02MAR1998  LON        147
+622     02MAR1998  FRA        176
+132     02MAR1998  YYZ        106
+271     02MAR1998  PAR        172
+219     03MAR1998  LON        197
+622     03MAR1998  FRA        180
+132     03MAR1998  YYZ         75
+271     03MAR1998  PAR        147
+219     04MAR1998  LON        232
+622     04MAR1998  FRA        137
+132     04MAR1998  YYZ        117
+
+                                                 SAMDAT4 Data (Partial)          09:05 Wednesday, December 2, 2026     4
+
+FLIGHT      DATES  DEST  IDNUM
+------------------------------
+132     01MAR1998  YYZ   1739
+132     01MAR1998  YYZ   1478
+132     01MAR1998  YYZ   1130
+132     01MAR1998  YYZ   1390
+132     01MAR1998  YYZ   1983
+132     01MAR1998  YYZ   1111
+219     01MAR1998  LON   1407
+219     01MAR1998  LON   1777
+219     01MAR1998  LON   1103
+219     01MAR1998  LON   1125
+219     01MAR1998  LON   1350
+219     01MAR1998  LON   1332
+271     01MAR1998  PAR   1439
+271     01MAR1998  PAR   1442
+271     01MAR1998  PAR   1132
+
+                                                 SAMDAT5 Data (Partial)          09:05 Wednesday, December 2, 2026     5
+
+IDNUM  SEX  JOBCODE    SALARY      BIRTH      HIRED
+---------------------------------------------------
+1919   M    TA2         34376  12SEP1960  04JUN1987
+1653   F    ME2         35108  15OCT1964  09AUG1990
+1400   M    ME1         29769  05NOV1967  16OCT1990
+1350   F    FA3         32886  31AUG1965  29JUL1990
+1401   M    TA3         38822  13DEC1950  17NOV1985
+1499   M    ME3         43025  26APR1954  07JUN1980
+1101   M    SCP         18723  06JUN1962  01OCT1990
+1333   M    PT2         88606  30MAR1961  10FEB1981
+1402   M    TA2         32615  17JAN1963  02DEC1990
+1479   F    TA3         38785  22DEC1968  05OCT1989
+1403   M    ME1         28072  28JAN1969  21DEC1991
+1739   M    PT1         66517  25DEC1964  27JAN1991
+1658   M    SCP         17943  08APR1967  29FEB1992
+1428   F    PT1         68767  04APR1960  16NOV1991
+1782   M    ME2         35345  04DEC1970  22FEB1992
+
+                                                      SAMDAT6 Data               09:05 Wednesday, December 2, 2026     6
+
+IDNUM  SEX  JOBCODE    SALARY      BIRTH      HIRED
+---------------------------------------------------
+1639   F    TA3         42260  26JUN1957  28JAN1984
+1065   M    ME3         38090  26JAN1944  07JAN1987
+1561   M    TA3         36514  30NOV1963  07OCT1987
+1221   F    FA3         29896  22SEP1967  04OCT1991
+1447   F    FA1         22123  07AUG1972  29OCT1992
+1998   M    SCP         23100  10SEP1970  02NOV1992
+1036   F    TA3         42465  19MAY1965  23OCT1984
+1106   M    PT3         94039  06NOV1957  16AUG1984
+1129   F    ME3         36758  08DEC1961  17AUG1991
+1350   F    FA3         36098  31AUG1965  29JUL1990
+1369   M    TA3         36598  28DEC1961  13MAR1987
+1076   M    PT1         69742  14OCT1955  03OCT1991
+
+                                                 SAMDAT7 Data (Partial)          09:05 Wednesday, December 2, 2026     7
+
+IDNUM  LNAME            FNAME            CITY             STATE  HPHONE
+-----------------------------------------------------------------------------
+1919   ADAMS            GERALD           STAMFORD         CT     203/781-1255
+1653   ALIBRANDI        MARIA            BRIDGEPORT       CT     203/675-7715
+1400   ALHERTANI        ABDULLAH         NEW YORK         NY     212/586-0808
+1350   ALVAREZ          MERCEDES         NEW YORK         NY     718/383-1549
+1401   ALVAREZ          CARLOS           PATERSON         NJ     201/732-8787
+1499   BAREFOOT         JOSEPH           PRINCETON        NJ     201/812-5665
+1101   BAUCOM           WALTER           NEW YORK         NY     212/586-8060
+1333   BANADYGA         JUSTIN           STAMFORD         CT     203/781-1777
+1402   BLALOCK          RALPH            NEW YORK         NY     718/384-2849
+1479   BALLETTI         MARIE            NEW YORK         NY     718/384-8816
+1403   BOWDEN           EARL             BRIDGEPORT       CT     203/675-3434
+1739   BRANCACCIO       JOSEPH           NEW YORK         NY     212/587-1247
+1658   BREUHAUS         JEREMY           NEW YORK         NY     212/587-3622
+1428   BRADY            CHRISTINE        STAMFORD         CT     203/781-1212
+1782   BREWCZAK         JAKOB            STAMFORD         CT     203/781-0019
+
+                                                 SAMDAT8 Data (Partial)          09:05 Wednesday, December 2, 2026     8
+
+Supervisor         Job
+Id          STATE  Category
+---------------------------
+1677        CT     BC
+1834        NY     BC
+1431        CT     FA
+1433        NJ     FA
+1983        NY     FA
+1385        CT     ME
+1420        NJ     ME
+1882        NY     ME
+1935        CT     NA
+1417        NJ     NA
+1352        NY     NA
+1106        CT     PT
+1442        NJ     PT
+1118        NY     PT
+1405        NJ     SC
+
+                                                 SAMDAT9 Data (Partial)          09:05 Wednesday, December 2, 2026     9
+
+  INVNUM  BILLEDTO   AMTBILL  COUNTRY                AMTINUS  BILLEDBY   BILLEDON     PAIDON
+--------------------------------------------------------------------------------------------
+   11270  39045213  8.7386E9  Brazil                 2256870    239185  05OCT1998  18OCT1998
+   11271  18543489  11063836  USA                   11063836    457232  05OCT1998          .
+   11273  19783482  252148.5  USA                   252148.5    239185  06OCT1998  11NOV1998
+   11276  14324742   1934460  USA                    1934460    135673  06OCT1998  20OCT1998
+   11278  14898029   1400825  USA                    1400825    239185  06OCT1998  19OCT1998
+   11280  39045213  8.7386E9  Brazil                 2256870    423286  07OCT1998  20OCT1998
+   11282  19783482  252148.5  USA                   252148.5    457232  07OCT1998  25OCT1998
+   11285  38763919   2234301  Argentina              2256870    239185  10OCT1998  30NOV1998
+   11286  43459747  14836604  Australia             11063836    423286  10OCT1998          .
+   11287  15432147  252148.5  USA                   252148.5    457232  11OCT1998  04NOV1998
+   12051  39045213  8.7386E9  Brazil                 2256870    457232  02NOV1998          .
+   12102  18543489  11063836  USA                   11063836    239185  17NOV1998          .
+   12263  19783482  252148.5  USA                   252148.5    423286  05DEC1998          .
+   12468  14898029   1400825  USA                    1400825    135673  24DEC1998  02JAN1999
+   12471  39045213  8.7386E9  Brazil                 2256870    457232  27DEC1998          .
+
+                                                SAMDAT10 Data (Partial)          09:05 Wednesday, December 2, 2026    10
+
+   EMPID   HIREDATE    SALARY  DEPT     JOBCODE  GENDER   BIRTHDTE  LASTNAME            FRSTNAME         MIDNAME          PHONE
+-------------------------------------------------------------------------------------------------------------------------------
+  119012  01JUL1973  42340.58  CSR010       602  F       05JAN1951  WOLF-PROVENZA       G.               ANDREA           3467
+  120591  05DEC1985  31000.55  SHP002       602  F       12FEB1945  HAMMERSTEIN         S.               RACHAEL          3287
+  123456  04APR1994         .  ACC043      1204                  .  VARGAS              CHRIS            J.
+  127845  16JAN1973  75320.34  ACC024       204  M       25DEC1948  MEDER               VLADIMIR         JORAN            6231
+  129540  01AUG1987  56123.34  SHP002       204  F       31JUL1965  CHOULAI             CLARA            JANE             3921
+  135673  15JUL1989  46322.58  ACC013       602  F       21MAR1966  HEMESLY             STEPHANIE        J.               6329
+  212916  15FEB1958  52345.58  CSR010       602  F       29MAY2035  WACHBERGER          MARIE-LOUISE     TERESA           8562
+  216382  15JUN1990  34004.65  SHP013       602  F       24JUL1968  PURINTON            PRUDENCE         VALENTINE        3852
+  234967  19DEC1993     17000  CSR004       602  M       21DEC1972  SMITH               GILBERT          IRVINE           7274
+  237642  01NOV1981  43200.34  SHP013       602  M       13MAR1959  BATTERSBY           R.               STEPHEN          8342
+  239185  07MAY1986  57920.66  ACC024       602  M       28AUG1964  DOS REMEDIOS        LEONARD          WESLEY           4892
+  254896  04APR1990  35000.74  CSR011       204  M       06APR1954  TAYLOR-HUNYADI      ITO              MISHIMA          0231
+  321783  10SEP1973  48931.58  CSR011       602  M       03JUN1940  GONZALES            GUILLERMO        RICARDO          3642
+  328140  10JAN1980  75000.34  ACC043      1204  F       02JUN1956  MEDINA-SIDONIA      MARGARET         ROSE             5901
+  346917  02MAR1992  46000.33  SHP013      1204  F       15MAR1955  SHIEKELESLAM        SHALA            Y.               8745
+
+                                                SAMDAT11 Data (Partial)          09:05 Wednesday, December 2, 2026    11
+
+CUSTOMER  STATE  ZIPCODE  COUNTRY               PHONE         NAME                                                          CONTACT                         ADDRESS                                   CITY                        FIRSTORD
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+12345678  NC                                    919/489-5682                                                                                                                                                                     28AUG1993
+14324742  CA     95123    USA                   408/629-0589  SANTA CLARA VALLEY TECHNOLOGY SPECIALISTS                     A. BAUM                         5089 CALERO AVENUE                        SAN JOSE                   05FEB1965
+14569877  NC     27514    USA                   919/489-6792  PRECISION PRODUCTS                                            CHARLES BARON                   198 FAYETTEVILLE ROAD                     MEMPHIS                    15AUG1983
+14898029  MD     20850    USA                   301/760-2541  UNIVERSITY BIOMEDICAL MATERIALS                               S. TURNER                       1598 PICCARD DRIVE                        ROCKVILLE                  12NOV1976
+15432147  MI     49001    USA                   616/582-3906  GREAT LAKES LABORATORY EQUIPMENT MANUFACTURERS                D.W. KADARAUCH                  103 HARRIET STREET                        KALAMAZOO                  28APR1986
+18543489  TX     78701    USA                   512/478-0788  LONE STAR STATE RESEARCH SUPPLIERS                            A. SILVERIA                     5609 RIO GRANDE                           AUSTIN                     10SEP1979
+19783482  VA     22090    USA                   703/714-2900  TWENTY-FIRST CENTURY MATERIALS                                M.R. HEFFERNAN                  4613 MICHAEL FARADAY DRIVE                RESTON                     18JUL1968
+19876078  CA     93274    USA                   209/686-3953  SAN JOAQUIN SCIENTIFIC AND INDUSTRIAL SUPPLY, INC.            J.A. WHITTEN                    1095 HIGHWAY 99 SOUTH                     TULARE                     11MAY1979
+26422096         75014    France                4268-54-72    SOCIETE DE RECHERCHES POUR LA CHIRURGIE ORTHOPEDIQUE          Y. CHAVANON                     40 RUE PERIGNON                           LA ROCHELLE                14JUN1983
+26984578         5110     Austria               43-57-04      INSTITUT FUER TEXTIL-FORSCHUNG                                GUNTER SPIELMANN                MECHITARISTENGASSE 5                      VIENNA                     25MAY1987
+27654351         5010     Belgium               02/215-37-32  INSTITUT DE RECHERCHE SCIENTIFIQUE MEDICALE                   I. CLEMENS                      103 RUE D'EGMONT                          BRUSSELS                   14OCT1986
+28710427  HV     3607     Netherlands           (021)570517   ANTONIE VAN LEEUWENHOEK VERENIGING VOOR MICROBIOLOGIE         M.C. BORGSTEEDE                 BIRMOERSTRAAT 34                          THE HAGUE                  10OCT1985
+29834248                  Britain               (0552)715311  BRITISH MEDICAL RESEARCH AND SURGICAL SUPPLY                  A.D.M. BRYCESON                 44 PRINCESS GATE, HYDE PARK               LONDON, SW7 1PU            29JAN1986
+31548901  BC              Canada                406/422-3413  NATIONAL COUNCIL FOR MATERIALS RESEARCH                       W.E. MACDONALD                  5063 RICHMOND MALL                        VANCOUVER, V5T 1L2         19MAR1984
+38763919         1405     Argentina             244-6324      INSTITUTO DE BIOLOGIA Y MEDICINA NUCLEAR                      JORGE RUNNAZZO                  SALGUERO 2345                             BUENOS AIRES               10DEC1984
+
+                                                SAMDAT12 Data (Partial)          09:05 Wednesday, December 2, 2026    12
+
+ORDERNUM  STOCKNUM    LENGTH  FABCHARG  SHIPTO      DATEORD    SHIPPED   TAKENBY   PROCSBY  SPECFLAG
+----------------------------------------------------------------------------------------------------
+   11269      9870       690         .  19876078  03OCT1998          .    212916         .
+   11270      1279      1750   2256870  39045213  03OCT1998  19OCT1998    321783    237642  X
+   11271      8934       110  11063836  18543489  03OCT1998  13OCT1998    456910    456921
+   11272      3478      1000         .  29834248  03OCT1998          .    234967         .
+   11273      2567       450  252148.5  19783482  04OCT1998  14NOV1998    119012    216382
+   11274      4789      1000         .  15432147  04OCT1998          .    212916         .
+   11275      3478      1000         .  29834248  04OCT1998          .    234967         .
+   11276      1279      1500   1934460  14324742  04OCT1998  21OCT1998    321783    120591  X
+   11277      8934       100  10058033  31548901  05OCT1998          .    456910         .
+   11278      2567      2500   1400825  14898029  05OCT1998  20OCT1998    119012    456921
+   11279      9870       650         .  48345514  05OCT1998          .    212916         .
+   11280      1279      1750   2256870  39045213  06OCT1998  21OCT1998    321783    237642  X
+   11281      8934       110  11063836  18543489  06OCT1998  27OCT1998    456910    216382
+   11282      2567       450  252148.5  19783482  06OCT1998  26OCT1998    119012    456921
+   11283      9870       690         .  18543489  07OCT1998          .    212916         .
+
+                                        Libname Sample 1: New Jersey Phone List                                       13
+                                                                                 09:05 Wednesday, December 2, 2026
+
+                                  Obs    LNAME        FNAME      STATE    HPHONE
+
+                                    5    ALVAREZ      CARLOS      NJ      201/732-8787
+                                    6    BAREFOOT     JOSEPH      NJ      201/812-5665
+                                   29    DACKO        JASON       NJ      201/732-2323
+                                   40    FUJIHARA     KYOKO       NJ      201/812-0902
+                                   52    HENDERSON    WILLIAM     NJ      201/812-4789
+                                   62    JOHNSON      JACKSON     NJ      201/732-3678
+                                   68    LAWRENCE     KATHY       NJ      201/812-3337
+                                   81    MURPHEY      JOHN        NJ      201/812-4414
+                                   84    NEWKIRK      SANDRA      NJ      201/812-3331
+                                   85    NEWKIRK      WILLIAM     NJ      201/732-6611
+                                   99    PETERS       RANDALL     NJ      201/812-2478
+
+
+                                           Libname Sample 2: Salary Analysis     09:05 Wednesday, December 2, 2026    14
+
+                                   Obs    IDNUM    JOBCODE        SALARY    CATEGORY
+
+                                     1    1919       TA2      $34,376.00      Avg
+                                     2    1653       ME2      $35,108.00      Avg
+                                     3    1400       ME1      $29,769.00      Low
+                                     4    1350       FA3      $32,886.00      Avg
+                                     5    1401       TA3      $38,822.00      Avg
+                                     6    1499       ME3      $43,025.00      Avg
+                                     7    1101       SCP      $18,723.00      Low
+                                     8    1333       PT2      $88,606.00      High
+                                     9    1402       TA2      $32,615.00      Avg
+                                    10    1479       TA3      $38,785.00      Avg
+                                    11    1403       ME1      $28,072.00      Low
+                                    12    1739       PT1      $66,517.00      High
+                                    13    1658       SCP      $17,943.00      Low
+                                    14    1428       PT1      $68,767.00      High
+                                    15    1782       ME2      $35,345.00      Avg
+                                    16    1244       ME2      $36,925.00      Avg
+                                    17    1383       BCK      $25,823.00      Low
+                                    18    1574       FA2      $28,572.00      Low
+                                    19    1789       SCP      $18,326.00      Low
+                                    20    1404       PT2      $91,376.00      High
+                                    21    1437       FA3      $33,104.00      Avg
+                                    22    1639       TA3      $40,260.00      Avg
+                                    23    1269       NA1      $41,690.00      Avg
+                                    24    1065       ME2      $35,090.00      Avg
+                                    25    1876       TA3      $39,675.00      Avg
+                                    26    1037       TA1      $28,558.00      Low
+                                    27    1129       ME2      $34,929.00      Avg
+                                    28    1988       FA3      $32,217.00      Avg
+                                    29    1405       SCP      $18,056.00      Low
+                                    30    1430       TA2      $32,925.00      Avg
+                                    31    1983       FA3      $33,419.00      Avg
+                                    32    1134       TA2      $33,462.00      Avg
+                                    33    1118       PT3      $111379.00      High
+                                    34    1438       TA3      $39,223.00      Avg
+                                    35    1125       FA2      $28,888.00      Low
+                                    36    1475       FA2      $27,787.00      Low
+                                    37    1117       TA3      $39,771.00      Avg
+                                    38    1935       NA2      $51,081.00      Avg
+                                    39    1124       FA1      $23,177.00      Low
+                                    40    1422       FA1      $22,454.00      Low
+                                    41    1616       TA2      $34,137.00      Avg
+                                    42    1406       ME2      $35,185.00      Avg
+                                    43    1120       ME1      $28,619.00      Low
+                                    44    1094       FA1      $22,268.00      Low
+                                    45    1389       BCK      $25,028.00      Low
+                                    46    1905       PT1      $65,111.00      High
+                                    47    1407       PT1      $68,096.00      High
+                                    48    1114       TA2      $32,928.00      Avg
+                                    49    1410       PT2      $84,685.00      High
+                                    50    1439       PT1      $70,736.00      High
+                                    51    1409       ME3      $41,551.00      Avg
+                                    52    1408       TA2      $34,138.00      Avg
+                                    53    1121       ME1      $29,112.00      Low
+                                    54    1991       TA1      $27,645.00      Low
+                                    55    1102       TA2      $34,542.00      Avg
+                                    56    1356       ME2      $36,869.00      Avg
+                                    57    1545       PT1      $66,130.00      High
+                                    58    1292       ME2      $36,691.00      Avg
+                                    59    1440       ME2      $35,757.00      Avg
+                                    60    1368       FA2      $27,808.00      Low
+                                    61    1369       TA2      $33,705.00      Avg
+                                    62    1411       FA2      $27,265.00      Low
+                                    63    1113       FA1      $22,367.00      Low
+                                    64    1704       BCK      $25,465.00      Low
+                                    65    1900       ME2      $35,105.00      Avg
+                                    66    1126       TA3      $40,899.00      Avg
+                                    67    1677       BCK      $26,007.00      Low
+                                    68    1441       FA2      $27,158.00      Low
+                                    69    1421       TA2      $33,155.00      Avg
+                                    70    1119       TA1      $26,924.00      Low
+                                    71    1834       BCK      $26,896.00      Low
+                                    72    1777       PT3      $109630.00      High
+                                    73    1663       BCK      $26,452.00      Low
+                                    74    1106       PT2      $89,632.00      High
+                                    75    1103       FA1      $23,738.00      Low
+                                    76    1477       FA2      $28,566.00      Low
+                                    77    1476       TA2      $34,803.00      Avg
+                                    78    1379       ME3      $42,264.00      Avg
+                                    79    1104       SCP      $17,946.00      Low
+                                    80    1009       TA1      $28,880.00      Low
+                                    81    1412       ME1      $27,799.00      Low
+                                    82    1115       FA3      $32,699.00      Avg
+                                    83    1128       TA2      $32,777.00      Avg
+                                    84    1442       PT2      $84,536.00      High
+                                    85    1417       NA2      $52,270.00      Avg
+                                    86    1478       PT2      $84,203.00      High
+                                    87    1673       BCK      $25,477.00      Low
+                                    88    1839       NA1      $43,433.00      Avg
+                                    89    1347       TA3      $40,079.00      Avg
+                                    90    1423       ME2      $35,773.00      Avg
+                                    91    1200       ME1      $27,816.00      Low
+                                    92    1970       FA1      $22,615.00      Low
+                                    93    1521       ME3      $41,526.00      Avg
+                                    94    1354       SCP      $18,335.00      Low
+                                    95    1424       FA2      $28,978.00      Low
+                                    96    1132       FA1      $22,413.00      Low
+                                    97    1845       BCK      $25,996.00      Low
+                                    98    1556       PT1      $71,349.00      High
+                                    99    1413       FA2      $27,435.00      Low
+                                   100    1123       TA1      $28,407.00      Low
+

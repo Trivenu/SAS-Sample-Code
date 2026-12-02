@@ -1,0 +1,424 @@
+                                                 SAMDAT1 Data (Partial)          09:05 Wednesday, December 2, 2026     1
+
+FLIGHT      DATES  DEPART  ORIG  DEST     MILES   BOARDED  CAPACITY
+-------------------------------------------------------------------
+114     01MAR1998    7:10  LGA   LAX       2475       172       210
+202     01MAR1998   10:43  LGA   ORD        740       151       210
+219     01MAR1998    9:31  LGA   LON       3442       198       250
+622     01MAR1998   12:19  LGA   FRA       3857       207       250
+132     01MAR1998   15:35  LGA   YYZ        366       115       178
+271     01MAR1998   13:17  LGA   PAR       3635       138       250
+302     01MAR1998   20:22  LGA   WAS        229       105       180
+114     02MAR1998    7:10  LGA   LAX       2475       119       210
+202     02MAR1998   10:43  LGA   ORD        740       120       210
+219     02MAR1998    9:31  LGA   LON       3442       147       250
+622     02MAR1998   12:19  LGA   FRA       3857       176       250
+132     02MAR1998   15:35  LGA   YYZ        366       106       178
+302     02MAR1998   20:22  LGA   WAS        229        78       180
+271     02MAR1998   13:17  LGA   PAR       3635       104       250
+114     03MAR1998    7:10  LGA   LAX       2475       197       210
+
+                                                 SAMDAT2 Data (Partial)          09:05 Wednesday, December 2, 2026     2
+
+FLIGHT      DATES  ORIG  DEST  DELAYCAT         DESTYPE             DELAY
+-------------------------------------------------------------------------
+114     01MAR1998  LGA   LAX   1-10 Minutes     Domestic                8
+202     01MAR1998  LGA   ORD   No Delay         Domestic               -5
+219     01MAR1998  LGA   LON   11+ Minutes      International          18
+622     01MAR1998  LGA   FRA   No Delay         International          -5
+132     01MAR1998  LGA   YYZ   11+ Minutes      International          14
+271     01MAR1998  LGA   PAR   1-10 Minutes     International           5
+302     01MAR1998  LGA   WAS   No Delay         Domestic               -2
+114     02MAR1998  LGA   LAX   No Delay         Domestic                0
+202     02MAR1998  LGA   ORD   1-10 Minutes     Domestic                5
+219     02MAR1998  LGA   LON   11+ Minutes      International          18
+622     02MAR1998  LGA   FRA   No Delay         International           0
+132     02MAR1998  LGA   YYZ   1-10 Minutes     International           5
+271     02MAR1998  LGA   PAR   1-10 Minutes     International           4
+302     02MAR1998  LGA   WAS   No Delay         Domestic                0
+114     03MAR1998  LGA   LAX   No Delay         Domestic               -1
+
+                                                 SAMDAT3 Data (Partial)          09:05 Wednesday, December 2, 2026     3
+
+FLIGHT      DATES  DEST   BOARDED
+---------------------------------
+219     01MAR1998  LON        198
+622     01MAR1998  FRA        207
+132     01MAR1998  YYZ        115
+271     01MAR1998  PAR        138
+219     02MAR1998  LON        147
+622     02MAR1998  FRA        176
+132     02MAR1998  YYZ        106
+271     02MAR1998  PAR        172
+219     03MAR1998  LON        197
+622     03MAR1998  FRA        180
+132     03MAR1998  YYZ         75
+271     03MAR1998  PAR        147
+219     04MAR1998  LON        232
+622     04MAR1998  FRA        137
+132     04MAR1998  YYZ        117
+
+                                                 SAMDAT4 Data (Partial)          09:05 Wednesday, December 2, 2026     4
+
+FLIGHT      DATES  DEST  IDNUM
+------------------------------
+132     01MAR1998  YYZ   1739
+132     01MAR1998  YYZ   1478
+132     01MAR1998  YYZ   1130
+132     01MAR1998  YYZ   1390
+132     01MAR1998  YYZ   1983
+132     01MAR1998  YYZ   1111
+219     01MAR1998  LON   1407
+219     01MAR1998  LON   1777
+219     01MAR1998  LON   1103
+219     01MAR1998  LON   1125
+219     01MAR1998  LON   1350
+219     01MAR1998  LON   1332
+271     01MAR1998  PAR   1439
+271     01MAR1998  PAR   1442
+271     01MAR1998  PAR   1132
+
+                                                 SAMDAT5 Data (Partial)          09:05 Wednesday, December 2, 2026     5
+
+IDNUM  SEX  JOBCODE    SALARY      BIRTH      HIRED
+---------------------------------------------------
+1919   M    TA2         34376  12SEP1960  04JUN1987
+1653   F    ME2         35108  15OCT1964  09AUG1990
+1400   M    ME1         29769  05NOV1967  16OCT1990
+1350   F    FA3         32886  31AUG1965  29JUL1990
+1401   M    TA3         38822  13DEC1950  17NOV1985
+1499   M    ME3         43025  26APR1954  07JUN1980
+1101   M    SCP         18723  06JUN1962  01OCT1990
+1333   M    PT2         88606  30MAR1961  10FEB1981
+1402   M    TA2         32615  17JAN1963  02DEC1990
+1479   F    TA3         38785  22DEC1968  05OCT1989
+1403   M    ME1         28072  28JAN1969  21DEC1991
+1739   M    PT1         66517  25DEC1964  27JAN1991
+1658   M    SCP         17943  08APR1967  29FEB1992
+1428   F    PT1         68767  04APR1960  16NOV1991
+1782   M    ME2         35345  04DEC1970  22FEB1992
+
+                                                      SAMDAT6 Data               09:05 Wednesday, December 2, 2026     6
+
+IDNUM  SEX  JOBCODE    SALARY      BIRTH      HIRED
+---------------------------------------------------
+1639   F    TA3         42260  26JUN1957  28JAN1984
+1065   M    ME3         38090  26JAN1944  07JAN1987
+1561   M    TA3         36514  30NOV1963  07OCT1987
+1221   F    FA3         29896  22SEP1967  04OCT1991
+1447   F    FA1         22123  07AUG1972  29OCT1992
+1998   M    SCP         23100  10SEP1970  02NOV1992
+1036   F    TA3         42465  19MAY1965  23OCT1984
+1106   M    PT3         94039  06NOV1957  16AUG1984
+1129   F    ME3         36758  08DEC1961  17AUG1991
+1350   F    FA3         36098  31AUG1965  29JUL1990
+1369   M    TA3         36598  28DEC1961  13MAR1987
+1076   M    PT1         69742  14OCT1955  03OCT1991
+
+                                                 SAMDAT7 Data (Partial)          09:05 Wednesday, December 2, 2026     7
+
+IDNUM  LNAME            FNAME            CITY             STATE  HPHONE
+-----------------------------------------------------------------------------
+1919   ADAMS            GERALD           STAMFORD         CT     203/781-1255
+1653   ALIBRANDI        MARIA            BRIDGEPORT       CT     203/675-7715
+1400   ALHERTANI        ABDULLAH         NEW YORK         NY     212/586-0808
+1350   ALVAREZ          MERCEDES         NEW YORK         NY     718/383-1549
+1401   ALVAREZ          CARLOS           PATERSON         NJ     201/732-8787
+1499   BAREFOOT         JOSEPH           PRINCETON        NJ     201/812-5665
+1101   BAUCOM           WALTER           NEW YORK         NY     212/586-8060
+1333   BANADYGA         JUSTIN           STAMFORD         CT     203/781-1777
+1402   BLALOCK          RALPH            NEW YORK         NY     718/384-2849
+1479   BALLETTI         MARIE            NEW YORK         NY     718/384-8816
+1403   BOWDEN           EARL             BRIDGEPORT       CT     203/675-3434
+1739   BRANCACCIO       JOSEPH           NEW YORK         NY     212/587-1247
+1658   BREUHAUS         JEREMY           NEW YORK         NY     212/587-3622
+1428   BRADY            CHRISTINE        STAMFORD         CT     203/781-1212
+1782   BREWCZAK         JAKOB            STAMFORD         CT     203/781-0019
+
+                                                 SAMDAT8 Data (Partial)          09:05 Wednesday, December 2, 2026     8
+
+Supervisor         Job
+Id          STATE  Category
+---------------------------
+1677        CT     BC
+1834        NY     BC
+1431        CT     FA
+1433        NJ     FA
+1983        NY     FA
+1385        CT     ME
+1420        NJ     ME
+1882        NY     ME
+1935        CT     NA
+1417        NJ     NA
+1352        NY     NA
+1106        CT     PT
+1442        NJ     PT
+1118        NY     PT
+1405        NJ     SC
+
+                                                 SAMDAT9 Data (Partial)          09:05 Wednesday, December 2, 2026     9
+
+  INVNUM  BILLEDTO   AMTBILL  COUNTRY                AMTINUS  BILLEDBY   BILLEDON     PAIDON
+--------------------------------------------------------------------------------------------
+   11270  39045213  8.7386E9  Brazil                 2256870    239185  05OCT1998  18OCT1998
+   11271  18543489  11063836  USA                   11063836    457232  05OCT1998          .
+   11273  19783482  252148.5  USA                   252148.5    239185  06OCT1998  11NOV1998
+   11276  14324742   1934460  USA                    1934460    135673  06OCT1998  20OCT1998
+   11278  14898029   1400825  USA                    1400825    239185  06OCT1998  19OCT1998
+   11280  39045213  8.7386E9  Brazil                 2256870    423286  07OCT1998  20OCT1998
+   11282  19783482  252148.5  USA                   252148.5    457232  07OCT1998  25OCT1998
+   11285  38763919   2234301  Argentina              2256870    239185  10OCT1998  30NOV1998
+   11286  43459747  14836604  Australia             11063836    423286  10OCT1998          .
+   11287  15432147  252148.5  USA                   252148.5    457232  11OCT1998  04NOV1998
+   12051  39045213  8.7386E9  Brazil                 2256870    457232  02NOV1998          .
+   12102  18543489  11063836  USA                   11063836    239185  17NOV1998          .
+   12263  19783482  252148.5  USA                   252148.5    423286  05DEC1998          .
+   12468  14898029   1400825  USA                    1400825    135673  24DEC1998  02JAN1999
+   12471  39045213  8.7386E9  Brazil                 2256870    457232  27DEC1998          .
+
+                                                SAMDAT10 Data (Partial)          09:05 Wednesday, December 2, 2026    10
+
+   EMPID   HIREDATE    SALARY  DEPT     JOBCODE  GENDER   BIRTHDTE  LASTNAME            FRSTNAME         MIDNAME          PHONE
+-------------------------------------------------------------------------------------------------------------------------------
+  119012  01JUL1973  42340.58  CSR010       602  F       05JAN1951  WOLF-PROVENZA       G.               ANDREA           3467
+  120591  05DEC1985  31000.55  SHP002       602  F       12FEB1945  HAMMERSTEIN         S.               RACHAEL          3287
+  123456  04APR1994         .  ACC043      1204                  .  VARGAS              CHRIS            J.
+  127845  16JAN1973  75320.34  ACC024       204  M       25DEC1948  MEDER               VLADIMIR         JORAN            6231
+  129540  01AUG1987  56123.34  SHP002       204  F       31JUL1965  CHOULAI             CLARA            JANE             3921
+  135673  15JUL1989  46322.58  ACC013       602  F       21MAR1966  HEMESLY             STEPHANIE        J.               6329
+  212916  15FEB1958  52345.58  CSR010       602  F       29MAY2035  WACHBERGER          MARIE-LOUISE     TERESA           8562
+  216382  15JUN1990  34004.65  SHP013       602  F       24JUL1968  PURINTON            PRUDENCE         VALENTINE        3852
+  234967  19DEC1993     17000  CSR004       602  M       21DEC1972  SMITH               GILBERT          IRVINE           7274
+  237642  01NOV1981  43200.34  SHP013       602  M       13MAR1959  BATTERSBY           R.               STEPHEN          8342
+  239185  07MAY1986  57920.66  ACC024       602  M       28AUG1964  DOS REMEDIOS        LEONARD          WESLEY           4892
+  254896  04APR1990  35000.74  CSR011       204  M       06APR1954  TAYLOR-HUNYADI      ITO              MISHIMA          0231
+  321783  10SEP1973  48931.58  CSR011       602  M       03JUN1940  GONZALES            GUILLERMO        RICARDO          3642
+  328140  10JAN1980  75000.34  ACC043      1204  F       02JUN1956  MEDINA-SIDONIA      MARGARET         ROSE             5901
+  346917  02MAR1992  46000.33  SHP013      1204  F       15MAR1955  SHIEKELESLAM        SHALA            Y.               8745
+
+                                                SAMDAT11 Data (Partial)          09:05 Wednesday, December 2, 2026    11
+
+CUSTOMER  STATE  ZIPCODE  COUNTRY               PHONE         NAME                                                          CONTACT                         ADDRESS                                   CITY                        FIRSTORD
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+12345678  NC                                    919/489-5682                                                                                                                                                                     28AUG1993
+14324742  CA     95123    USA                   408/629-0589  SANTA CLARA VALLEY TECHNOLOGY SPECIALISTS                     A. BAUM                         5089 CALERO AVENUE                        SAN JOSE                   05FEB1965
+14569877  NC     27514    USA                   919/489-6792  PRECISION PRODUCTS                                            CHARLES BARON                   198 FAYETTEVILLE ROAD                     MEMPHIS                    15AUG1983
+14898029  MD     20850    USA                   301/760-2541  UNIVERSITY BIOMEDICAL MATERIALS                               S. TURNER                       1598 PICCARD DRIVE                        ROCKVILLE                  12NOV1976
+15432147  MI     49001    USA                   616/582-3906  GREAT LAKES LABORATORY EQUIPMENT MANUFACTURERS                D.W. KADARAUCH                  103 HARRIET STREET                        KALAMAZOO                  28APR1986
+18543489  TX     78701    USA                   512/478-0788  LONE STAR STATE RESEARCH SUPPLIERS                            A. SILVERIA                     5609 RIO GRANDE                           AUSTIN                     10SEP1979
+19783482  VA     22090    USA                   703/714-2900  TWENTY-FIRST CENTURY MATERIALS                                M.R. HEFFERNAN                  4613 MICHAEL FARADAY DRIVE                RESTON                     18JUL1968
+19876078  CA     93274    USA                   209/686-3953  SAN JOAQUIN SCIENTIFIC AND INDUSTRIAL SUPPLY, INC.            J.A. WHITTEN                    1095 HIGHWAY 99 SOUTH                     TULARE                     11MAY1979
+26422096         75014    France                4268-54-72    SOCIETE DE RECHERCHES POUR LA CHIRURGIE ORTHOPEDIQUE          Y. CHAVANON                     40 RUE PERIGNON                           LA ROCHELLE                14JUN1983
+26984578         5110     Austria               43-57-04      INSTITUT FUER TEXTIL-FORSCHUNG                                GUNTER SPIELMANN                MECHITARISTENGASSE 5                      VIENNA                     25MAY1987
+27654351         5010     Belgium               02/215-37-32  INSTITUT DE RECHERCHE SCIENTIFIQUE MEDICALE                   I. CLEMENS                      103 RUE D'EGMONT                          BRUSSELS                   14OCT1986
+28710427  HV     3607     Netherlands           (021)570517   ANTONIE VAN LEEUWENHOEK VERENIGING VOOR MICROBIOLOGIE         M.C. BORGSTEEDE                 BIRMOERSTRAAT 34                          THE HAGUE                  10OCT1985
+29834248                  Britain               (0552)715311  BRITISH MEDICAL RESEARCH AND SURGICAL SUPPLY                  A.D.M. BRYCESON                 44 PRINCESS GATE, HYDE PARK               LONDON, SW7 1PU            29JAN1986
+31548901  BC              Canada                406/422-3413  NATIONAL COUNCIL FOR MATERIALS RESEARCH                       W.E. MACDONALD                  5063 RICHMOND MALL                        VANCOUVER, V5T 1L2         19MAR1984
+38763919         1405     Argentina             244-6324      INSTITUTO DE BIOLOGIA Y MEDICINA NUCLEAR                      JORGE RUNNAZZO                  SALGUERO 2345                             BUENOS AIRES               10DEC1984
+
+                                                SAMDAT12 Data (Partial)          09:05 Wednesday, December 2, 2026     1
+
+ORDERNUM  STOCKNUM    LENGTH  FABCHARG  SHIPTO      DATEORD    SHIPPED   TAKENBY   PROCSBY  SPECFLAG
+----------------------------------------------------------------------------------------------------
+   11269      9870       690         .  19876078  03OCT1998          .    212916         .
+   11270      1279      1750   2256870  39045213  03OCT1998  19OCT1998    321783    237642  X
+   11271      8934       110  11063836  18543489  03OCT1998  13OCT1998    456910    456921
+   11272      3478      1000         .  29834248  03OCT1998          .    234967         .
+   11273      2567       450  252148.5  19783482  04OCT1998  14NOV1998    119012    216382
+   11274      4789      1000         .  15432147  04OCT1998          .    212916         .
+   11275      3478      1000         .  29834248  04OCT1998          .    234967         .
+   11276      1279      1500   1934460  14324742  04OCT1998  21OCT1998    321783    120591  X
+   11277      8934       100  10058033  31548901  05OCT1998          .    456910         .
+   11278      2567      2500   1400825  14898029  05OCT1998  20OCT1998    119012    456921
+   11279      9870       650         .  48345514  05OCT1998          .    212916         .
+   11280      1279      1750   2256870  39045213  06OCT1998  21OCT1998    321783    237642  X
+   11281      8934       110  11063836  18543489  06OCT1998  27OCT1998    456910    216382
+   11282      2567       450  252148.5  19783482  06OCT1998  26OCT1998    119012    456921
+   11283      9870       690         .  18543489  07OCT1998          .    212916         .
+
+                                     Libname Sample 17: Ranking of Delayed Flights                                     2
+                                                                                 09:05 Wednesday, December 2, 2026
+
+            Obs    FLIGHT        DATES    ORIG    DEST    DELAYCAT        DESTYPE          DELAY    RANKING
+
+              1     114      01MAR1998    LGA     LAX     1-10 Minutes    Domestic            8         9
+              2     202      01MAR1998    LGA     ORD     No Delay        Domestic           -5        42
+              3     219      01MAR1998    LGA     LON     11+ Minutes     International      18         4
+              4     622      01MAR1998    LGA     FRA     No Delay        International      -5        42
+              5     132      01MAR1998    LGA     YYZ     11+ Minutes     International      14         8
+              6     271      01MAR1998    LGA     PAR     1-10 Minutes    International       5        13
+              7     302      01MAR1998    LGA     WAS     No Delay        Domestic           -2        36
+              8     114      02MAR1998    LGA     LAX     No Delay        Domestic            0        28
+              9     202      02MAR1998    LGA     ORD     1-10 Minutes    Domestic            5        13
+             10     219      02MAR1998    LGA     LON     11+ Minutes     International      18         4
+             11     622      02MAR1998    LGA     FRA     No Delay        International       0        28
+             12     132      02MAR1998    LGA     YYZ     1-10 Minutes    International       5        13
+             13     271      02MAR1998    LGA     PAR     1-10 Minutes    International       4        19
+             14     302      02MAR1998    LGA     WAS     No Delay        Domestic            0        28
+             15     114      03MAR1998    LGA     LAX     No Delay        Domestic           -1        32
+             16     202      03MAR1998    LGA     ORD     No Delay        Domestic           -1        32
+             17     219      03MAR1998    LGA     LON     1-10 Minutes    International       4        19
+             18     622      03MAR1998    LGA     FRA     No Delay        International      -2        36
+             19     132      03MAR1998    LGA     YYZ     1-10 Minutes    International       6        12
+             20     271      03MAR1998    LGA     PAR     1-10 Minutes    International       2        25
+             21     302      03MAR1998    LGA     WAS     1-10 Minutes    Domestic            5        13
+             22     114      04MAR1998    LGA     LAX     11+ Minutes     Domestic           15         6
+             23     202      04MAR1998    LGA     ORD     No Delay        Domestic           -5        42
+             24     219      04MAR1998    LGA     LON     1-10 Minutes    International       3        22
+             25     622      04MAR1998    LGA     FRA     11+ Minutes     International      30         1
+             26     132      04MAR1998    LGA     YYZ     No Delay        International      -5        42
+             27     271      04MAR1998    LGA     PAR     1-10 Minutes    International       5        13
+             28     302      04MAR1998    LGA     WAS     1-10 Minutes    Domestic            7        10
+             29     114      05MAR1998    LGA     LAX     No Delay        Domestic           -2        36
+             30     202      05MAR1998    LGA     ORD     1-10 Minutes    Domestic            2        25
+             31     219      05MAR1998    LGA     LON     1-10 Minutes    International       3        22
+             32     622      05MAR1998    LGA     FRA     No Delay        International      -6        46
+             33     132      05MAR1998    LGA     YYZ     1-10 Minutes    International       3        22
+             34     271      05MAR1998    LGA     PAR     1-10 Minutes    International       5        13
+             35     114      06MAR1998    LGA     LAX     No Delay        Domestic           -1        32
+             36     202      06MAR1998    LGA     ORD     No Delay        Domestic           -3        41
+             37     219      06MAR1998    LGA     LON     11+ Minutes     International      27         2
+             38     132      06MAR1998    LGA     YYZ     1-10 Minutes    International       7        10
+             39     302      06MAR1998    LGA     WAS     1-10 Minutes    Domestic            1        27
+             40     114      07MAR1998    LGA     LAX     No Delay        Domestic           -1        32
+             41     202      07MAR1998    LGA     ORD     No Delay        Domestic           -2        36
+             42     219      07MAR1998    LGA     LON     11+ Minutes     International      15         6
+             43     622      07MAR1998    LGA     FRA     11+ Minutes     International      21         3
+             44     132      07MAR1998    LGA     YYZ     No Delay        International      -2        36
+             45     271      07MAR1998    LGA     PAR     1-10 Minutes    International       4        19
+             46     302      07MAR1998    LGA     WAS     No Delay        Domestic            0        28
+
+
+                                   Libname Sample 18: Number of Employees by Jobcode                                   3
+                                                                                 09:05 Wednesday, December 2, 2026
+
+                           -----------------------------------------------------------------
+                           |                            JOBCODE                            |
+                           |---------------------------------------------------------------|
+                           |BCK|FA1|FA2|FA3|ME1|ME2|ME3|NA1|NA2|PT1|PT2|PT3|SCP|TA1|TA2|TA3|
+                           |---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---|
+                           | # | # | # | # | # | # | # | # | # | # | # | # | # | # | # | # |
+                           |---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---|
+                           |  8|  7|  9|  5|  6| 11|  4|  2|  2|  7|  6|  2|  6|  5| 12|  8|
+                           -----------------------------------------------------------------
+
+
+                                   Libname Sample 19: SAMAT5 After Appending SAMDAT6                                   4
+                                                                                 09:05 Wednesday, December 2, 2026
+
+                           Obs    IDNUM    SEX    JOBCODE    SALARY        BIRTH        HIRED
+
+                             1    1919      M       TA2       34376    12SEP1960    04JUN1987
+                             2    1653      F       ME2       35108    15OCT1964    09AUG1990
+                             3    1400      M       ME1       29769    05NOV1967    16OCT1990
+                             4    1350      F       FA3       32886    31AUG1965    29JUL1990
+                             5    1401      M       TA3       38822    13DEC1950    17NOV1985
+                             6    1499      M       ME3       43025    26APR1954    07JUN1980
+                             7    1101      M       SCP       18723    06JUN1962    01OCT1990
+                             8    1333      M       PT2       88606    30MAR1961    10FEB1981
+                             9    1402      M       TA2       32615    17JAN1963    02DEC1990
+                            10    1479      F       TA3       38785    22DEC1968    05OCT1989
+                            11    1403      M       ME1       28072    28JAN1969    21DEC1991
+                            12    1739      M       PT1       66517    25DEC1964    27JAN1991
+                            13    1658      M       SCP       17943    08APR1967    29FEB1992
+                            14    1428      F       PT1       68767    04APR1960    16NOV1991
+                            15    1782      M       ME2       35345    04DEC1970    22FEB1992
+                            16    1244      M       ME2       36925    31AUG1963    17JAN1988
+                            17    1383      M       BCK       25823    25JAN1968    20OCT1992
+                            18    1574      M       FA2       28572    27APR1960    20DEC1992
+                            19    1789      M       SCP       18326    25JAN1957    11APR1978
+                            20    1404      M       PT2       91376    24FEB1953    01JAN1980
+                            21    1437      F       FA3       33104    20SEP1960    31AUG1984
+                            22    1639      F       TA3       40260    26JUN1957    28JAN1984
+                            23    1269      M       NA1       41690    03MAY1972    28NOV1992
+                            24    1065      M       ME2       35090    26JAN1944    07JAN1987
+                            25    1876      M       TA3       39675    20MAY1958    27APR1985
+                            26    1037      F       TA1       28558    10APR1964    13SEP1992
+                            27    1129      F       ME2       34929    08DEC1961    17AUG1991
+                            28    1988      M       FA3       32217    30NOV1959    18SEP1984
+                            29    1405      M       SCP       18056    05MAR1966    26JAN1992
+                            30    1430      F       TA2       32925    28FEB1962    27APR1987
+                            31    1983      F       FA3       33419    28FEB1962    27APR1987
+                            32    1134      F       TA2       33462    05MAR1969    21DEC1988
+                            33    1118      M       PT3      111379    16JAN1944    18DEC1980
+                            34    1438      F       TA3       39223    15MAR1965    18NOV1987
+                            35    1125      F       FA2       28888    08NOV1968    11DEC1987
+                            36    1475      F       FA2       27787    15DEC1961    13JUL1990
+                            37    1117      M       TA3       39771    05JUN1963    13AUG1992
+                            38    1935      F       NA2       51081    28MAR1954    16OCT1981
+                            39    1124      F       FA1       23177    10JUL1958    01OCT1990
+                            40    1422      F       FA1       22454    04JUN1964    06APR1991
+                            41    1616      F       TA2       34137    01MAR1970    04JUN1993
+                            42    1406      M       ME2       35185    08MAR1961    17FEB1987
+                            43    1120      M       ME1       28619    11SEP1972    07OCT1993
+                            44    1094      M       FA1       22268    02APR1970    17APR1991
+                            45    1389      M       BCK       25028    15JUL1959    18AUG1990
+                            46    1905      M       PT1       65111    16APR1972    29MAY1992
+                            47    1407      M       PT1       68096    23MAR1969    18MAR1990
+                            48    1114      F       TA2       32928    18SEP1969    27JUN1987
+                            49    1410      M       PT2       84685    03MAY1967    07NOV1986
+                            50    1439      F       PT1       70736    06MAR1964    10SEP1990
+                            51    1409      M       ME3       41551    19APR1950    22OCT1981
+                            52    1408      M       TA2       34138    29MAR1960    14OCT1987
+                            53    1121      M       ME1       29112    26SEP1971    07DEC1991
+                            54    1991      F       TA1       27645    07MAY1972    12DEC1992
+                            55    1102      M       TA2       34542    01OCT1959    15APR1991
+                            56    1356      M       ME2       36869    26SEP1957    22FEB1983
+                            57    1545      M       PT1       66130    12AUG1959    29MAY1990
+                            58    1292      F       ME2       36691    28OCT1964    02JUL1989
+                            59    1440      F       ME2       35757    27SEP1962    09APR1991
+                            60    1368      M       FA2       27808    11JUN1961    03NOV1984
+                            61    1369      M       TA2       33705    28DEC1961    13MAR1987
+                            62    1411      M       FA2       27265    27MAY1961    01DEC1989
+                            63    1113      F       FA1       22367    15JAN1968    17OCT1991
+                            64    1704      M       BCK       25465    30AUG1966    28JUN1987
+                            65    1900      M       ME2       35105    25MAY1962    27OCT1987
+                            66    1126      F       TA3       40899    28MAY1963    21NOV1980
+                            67    1677      M       BCK       26007    05NOV1963    27MAR1989
+                            68    1441      F       FA2       27158    19NOV1969    23MAR1991
+                            69    1421      M       TA2       33155    08JAN1959    28FEB1990
+                            70    1119      M       TA1       26924    20JUN1962    06SEP1988
+                            71    1834      M       BCK       26896    08FEB1972    02JUL1992
+                            72    1777      M       PT3      109630    23SEP1951    21JUN1981
+                            73    1663      M       BCK       26452    11JAN1967    11AUG1991
+                            74    1106      M       PT2       89632    06NOV1957    16AUG1984
+                            75    1103      F       FA1       23738    16FEB1968    23JUL1992
+                            76    1477      M       FA2       28566    21MAR1964    07MAR1988
+                            77    1476      F       TA2       34803    30MAY1966    17MAR1987
+                            78    1379      M       ME3       42264    08AUG1961    10JUN1984
+                            79    1104      M       SCP       17946    25APR1963    10JUN1991
+                            80    1009      M       TA1       28880    02MAR1959    26MAR1992
+                            81    1412      M       ME1       27799    18JUN1956    05DEC1991
+                            82    1115      F       FA3       32699    22AUG1960    29FEB1980
+                            83    1128      F       TA2       32777    23MAY1965    20OCT1990
+                            84    1442      F       PT2       84536    05SEP1966    12APR1988
+                            85    1417      M       NA2       52270    27JUN1964    07MAR1989
+                            86    1478      M       PT2       84203    09AUG1959    24OCT1990
+                            87    1673      M       BCK       25477    27FEB1970    15JUL1991
+                            88    1839      F       NA1       43433    29NOV1970    03JUL1993
+                            89    1347      M       TA3       40079    21SEP1967    06SEP1984
+                            90    1423      F       ME2       35773    14MAY1968    19AUG1990
+                            91    1200      F       ME1       27816    10JAN1971    14AUG1992
+                            92    1970      F       FA1       22615    25SEP1964    12MAR1991
+                            93    1521      M       ME3       41526    12APR1963    13JUL1988
+                            94    1354      F       SCP       18335    29MAY1971    16JUN1992
+                            95    1424      F       FA2       28978    04AUG1969    11DEC1989
+                            96    1132      F       FA1       22413    30MAY1972    22OCT1993
+                            97    1845      M       BCK       25996    20NOV1959    22MAR1980
+                            98    1556      M       PT1       71349    22JUN1964    11DEC1991
+                            99    1413      M       FA2       27435    16SEP1965    02JAN1990
+                           100    1123      F       TA1       28407    31OCT1972    05DEC1992
+
+
+                                    Libname Sample 20: Invoice Frequency by Country                                    5
+                                                                                 09:05 Wednesday, December 2, 2026
+
+                                                   The FREQ Procedure
+
+                                                                   Cumulative    Cumulative
+                             COUNTRY      Frequency     Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             Argentina           2       11.76             2        11.76
+                             Australia           1        5.88             3        17.65
+                             Brazil              4       23.53             7        41.18
+                             USA                10       58.82            17       100.00

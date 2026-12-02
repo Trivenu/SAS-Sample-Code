@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_create_sample_data",
+  "source_file": "SAS Foundation/createSampleData.sas",
+  "source_blob_sha": "dff0522a955d151cac5b0c2c650622e50cffd96b",
+  "source_commit": "1ebf3b76aa92a5cf57c113cf849a1daaadf86bc8",
+  "notes": "createSampleData.sas lines 1-1082: builds SAMDAT1-SAMDAT12 from datalines into the samples library (library pointed at a scratch dir; the DBMS-table copy section at the end of the file is not part of this bundle)."
+}

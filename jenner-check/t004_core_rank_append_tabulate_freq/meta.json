@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_core_rank_append_tabulate_freq",
+  "source_file": "SAS Foundation/coreSamples.sas",
+  "source_blob_sha": "668ef899a2bfcb5f63b7f92aa2f6889d9ce8319c",
+  "source_commit": "1ebf3b76aa92a5cf57c113cf849a1daaadf86bc8",
+  "notes": "createSampleData.sas lines 1-1082 (data build) followed by coreSamples.sas lines 358-421 (LIBNAME Samples 17-20: PROC RANK, PROC DELETE, PROC TABULATE, PROC APPEND, PROC FREQ). mydblib and samples both point at a scratch dir."
+}
